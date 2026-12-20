@@ -79,9 +79,8 @@ A document and data-processing pilot built to support a digital measurement, rep
 
 ## Research & Experience
 
-- **SafeSpeak — Research Internship:** Worked on an AI-assisted childhood trauma screening tool using OpenAI Whisper and BERT.
 - **PES MUN Society — Editor-in-Chief:** Lead editorial responsibilities and content development.
-- **LexTech Hackathon:** Placed fourth after qualifying through the quiz round.
+
 
 ## Areas I'm Exploring
 
