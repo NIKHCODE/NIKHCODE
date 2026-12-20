@@ -1,87 +1,95 @@
 <div align="center">
 
-# Hi, I'm Nikhil Sai 👋
+# Nikhil Sai Madala
 
-### Computer Science Undergraduate | AI/ML • Software Engineering • Cybersecurity
+### Computer Science Undergraduate | Full-Stack Development • AI/ML • Climate Tech
 
-I build practical software and machine-learning projects, explore computer systems and security, and enjoy turning technical ideas into working applications.
+I’m a Computer Science undergraduate at **PES University** interested in building useful, reliable software and applied AI systems. I enjoy working across the stack — from data and model development to backend services, databases, and user-facing applications.
 
 [![GitHub](https://img.shields.io/badge/GitHub-NIKHCODE-181717?style=for-the-badge&logo=github)](https://github.com/NIKHCODE)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](ADD_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ADD_EMAIL_ADDRESS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nikhil-sai-madala-29bba3281/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madalanikhilsai@gmail.com)
 
 </div>
 
 ---
 
-## About
+## About Me
 
 - 🎓 B.Tech Computer Science student at **PES University**.
-- 🧠 Interested in **machine learning, applied AI, software engineering, and cybersecurity**.
-- 🔬 Research experience includes an AI-assisted childhood trauma screening project.
-- 🛠️ I enjoy building end-to-end projects — from data processing and model development to APIs and user interfaces.
-- 🤝 Open to **internships, research opportunities, and collaborative projects**.
+- 💻 Interested in **full-stack engineering, machine learning, applied AI, and cybersecurity**.
+- 🔬 Research experience contributing to an AI-assisted childhood trauma screening project.
+- 🌱 Interested in technology with practical impact, including climate-focused data applications.
+- 🤝 Open to software engineering and AI/ML internships, research opportunities, and meaningful collaborations.
 
 ## Technical Skills
 
-| Area | Technologies |
+| Category | Technologies |
 |---|---|
-| Programming | Python, C, JavaScript |
-| AI / Machine Learning | PyTorch, scikit-learn, XGBoost, Vision Transformers, NLP |
-| Web Development | React, Node.js, Express.js, Gradio, Streamlit |
-| Databases | MySQL, MongoDB |
-| Tools & Platforms | Git, GitHub, Linux, Google Colab |
-| Core CS | Data Structures & Algorithms, Operating Systems, DBMS, Computer Networks, Applied Cryptography |
+| Programming Languages | Python, C, JavaScript |
+| Frontend | React, HTML, CSS |
+| Backend | Node.js, Express.js |
+| AI / Machine Learning | PyTorch, scikit-learn, XGBoost, NLP, Vision Transformers |
+| Data & Databases | pandas, SciPy, MySQL, MongoDB |
+| Developer Tools | Git, GitHub, Linux, Google Colab |
+| Computer Science Foundations | Data Structures & Algorithms, DBMS, Operating Systems, Computer Networks, Applied Cryptography |
 
 ## Featured Projects
 
-### 🧬 [Pathology AI — Histopathology Image Classification](https://github.com/NIKHCODE/pathology-ai)
-A deep-learning application that analyzes digital pathology images using a **Vision Transformer (ViT-Small/16)**.
+### Full-Stack Development
 
-- Built with PyTorch, timm, Gradio, OpenCV, and Grad-CAM.
-- Uses PCam, BreakHis, and Camelyon16 datasets.
-- Includes visual explanations, batch analysis, analysis history, and PDF report generation.
-- The repository README reports 99% accuracy and an AUC-ROC of 0.9993; see the project documentation for its evaluation details.
+#### 🧑‍🤝‍🧑 Capstone Team Management Portal
+A portal concept for managing capstone team registration and coordination. The system is designed around student records, team membership, mentor assignment, and registration status.
 
-### 🎬 [PlotTwist — Gamified Entertainment Platform](https://github.com/NIKHCODE/WebTech-Mini-Project)
-A web platform where fans predict plot developments, vote on predictions, and earn points for accurate guesses.
+**Focus areas:** Full-stack development · Database design · Role-based workflows
 
-- Built around series discovery, predictions, leaderboards, user accounts, and episode updates.
-- JavaScript-based full-stack application.
+[View repository](ADD_CAPSTONE_REPOSITORY_URL)
 
-### 🖥️ [OS-Jackfruit — Multi-Container Runtime](https://github.com/NIKHCODE/OS-Jackfruit)
-An operating-systems project exploring a multi-container runtime.
+#### 📚 Campus Library Reservation Gateway
+A digital campus library reservation project focused on making library resource reservations and related workflows easier to manage.
 
-- Implemented in C.
-- Includes a user-space supervisor, workloads, and a Linux kernel monitoring module.
-- Developed as a collaborative academic project.
+**Focus areas:** Web development · Database management · Software engineering
 
-### 🌐 [Host Discovery over SDN](https://github.com/NIKHCODE/Host-Discovery-SDN-PES1UG24CS253)
-A project focused on host discovery in a Software-Defined Networking environment.
+[View repository](ADD_CAMPUS_LIBRARY_REPOSITORY_URL)
 
-### 🌱 [Willows Health — dMRV Pipeline](https://github.com/NIKHCODE/willows-pilot)
-A Python data-processing pilot using document extraction and analytical workflows.
+### AI / Machine Learning
 
-- Built with Python, pandas, pdfplumber, python-docx, SciPy, and Streamlit.
+#### 🌍 Climate Signal Lab
+A climate-focused data and machine-learning project exploring signals and patterns in climate-related data.
 
-### 🧪 [ML Hackathon — PathSnap](https://github.com/NIYKHCODE/ML_Hackathon)
-Machine-learning hackathon project using an XGBoost model and a structured testing workflow.
+**Focus areas:** Data analysis · Machine learning · Climate technology
 
-> Replace or remove any project entry if the repository is private, renamed, or no longer representative of your current work.
+[View repository](ADD_CLIMATE_SIGNAL_LAB_REPOSITORY_URL)
+
+#### 🧬 Pathology AI
+A deep-learning project for histopathology image analysis using a Vision Transformer (ViT-Small/16) approach.
+
+**Focus areas:** Deep learning · Computer vision · PyTorch
+
+[View repository](https://github.com/NIKHCODE/pathology-ai)
+
+### Climate Data / Engineering
+
+#### 🌱 Willows Project — dMRV Pipeline
+A document and data-processing pilot built to support a digital measurement, reporting, and verification (dMRV) workflow.
+
+**Focus areas:** Python · Data engineering · Document processing · Streamlit
+
+[View repository](https://github.com/NIKHCODE/willows-pilot)
 
 ## Research & Experience
 
-- **SafeSpeak — Research Internship:** Contributed to an AI-assisted childhood trauma screening tool using OpenAI Whisper and BERT.
-- **PES SOC — Security Operations exposure:** Interest and project work around threat detection, log analysis, and alert response.
-- **Hackathon:** LexTech Hackathon — placed fourth after qualifying through the quiz round.
-- **Leadership:** Editor-in-Chief, PES MUN Society.
+- **SafeSpeak — Research Internship:** Worked on an AI-assisted childhood trauma screening tool using OpenAI Whisper and BERT.
+- **PES MUN Society — Editor-in-Chief:** Lead editorial responsibilities and content development.
+- **LexTech Hackathon:** Placed fourth after qualifying through the quiz round.
 
-## Currently Exploring
+## Areas I'm Exploring
 
 - Applied machine learning and deep learning
-- Secure software development and cybersecurity
-- Systems programming and operating systems
-- Building reliable, end-to-end applications
+- Full-stack application architecture
+- Cybersecurity and secure software development
+- Data-driven climate applications
+- Systems programming and core computer science
 
 ## GitHub Activity
 
@@ -98,7 +106,6 @@ Machine-learning hackathon project using an XGBoost model and a structured testi
 
 <div align="center">
 
-**Thanks for visiting!**  
-Feel free to explore my repositories or connect with me about internships, research, and collaborations.
+Thanks for visiting my profile. Feel free to explore my work or reach out to discuss internships, research, and collaborations.
 
 </div>
