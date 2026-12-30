@@ -18,7 +18,6 @@ Building practical software systems across full-stack engineering, applied machi
 
 - 🎓 B.Tech Computer Science student at **PES University**.
 - 💻 Interested in full-stack development, applied AI/ML, software engineering, cybersecurity, and systems security.
-- 🔬 Research experience in an AI-assisted childhood trauma screening project using speech and language technologies.
 - 🌱 Interested in applying data science and software engineering to climate and sustainability challenges.
 - 🤝 Open to software engineering and AI/ML internships, research opportunities, and technical collaborations.
 
@@ -93,8 +92,8 @@ A systems-security toolkit that investigates the practical performance and migra
 ## Research & Experience
 
 - **Cleteco Energies Limited — Internship:** Contributed to the Willows Health Pilot digital MRV document and data-processing workflow.
-- **SafeSpeak — Research Internship:** Worked on an AI-assisted childhood trauma screening project combining speech transcription with language-based analysis using OpenAI Whisper and BERT.
-- **PES MUN Society — Editor-in-Chief:** Lead editorial responsibilities, article development, and content publishing.
+  
+- **Centre for Cloud Computing and Big Data, PES University:** Worked on adaptability of Agentic AI under normal conditions to drifted conditions. Introduced novelty through taxonomy of drifts and computation metrics. The experiments are done and the paper is currently ready for publication.
 
 ## Areas of Interest
 
